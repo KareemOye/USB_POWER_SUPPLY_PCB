@@ -44,7 +44,7 @@ the output regulation isn't disturbed, and the power traces are widened to
 
 ## Testing & Measurement
 
-![Efficiency and load regulation](v01/Efficiency_Graph_V01.png)
+![Efficiency and load regulation](v01/Efficiency_vs_OutputCurrent.png)
 
 Measured at Vin = 12 V with resistive loads (10.3 Ω, 5.9 Ω, 3.6 Ω), Vout taken at the
 USB connector and input power from the bench supply readout. 
