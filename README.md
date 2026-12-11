@@ -44,14 +44,25 @@ the output regulation isn't disturbed, and the power traces are widened to
 
 ## Testing & Measurement
 
-![Efficiency and load regulation](v01/Efficiency_vs_OutputCurrent.png)
+Efficiency
 
-Measured at Vin = 12 V with resistive loads (10.3 Ω, 5.9 Ω, 3.6 Ω), Vout taken at the
-USB connector and input power from the bench supply readout. 
+I measured efficiency at three input voltages (9 V, 12 V and 15 V), with output loads
+from no load up to 1.5 A, which is the current rating of the USB connector. At each
+point I logged input voltage and current as well as output voltage and current. Efficiency
+is calculated as P_out / P_in.
 
-Efficiency is about 80 to 83 % up to 0.8 A and drops to about 77 % at 1.36 A, where
-the board runs very hot (around 2 W of losses). Vout stays between 4.90 and 4.91 V
-from no load to 1.36 A, well inside the USB spec. 
+![Efficiency graph](v01/Efficiency_vs_OutputCurrent.png)
+
+Efficiency peaks at about 80% between 0.5 A and 1 A at every input voltage. The best
+result was 80.7% at 12 V in and 1 A output. At light load, efficiency is limited by fixed
+losses. The no-load input current was 9 mA at all three voltages, so the idle power
+rises with input voltage, from 0.081 W at 9 V to 0.135 W at 15 V. This is why 9 V
+gives the best efficiency at 0.1 A (70.7%) and 15 V the worst (66.8%). At full load
+the order reverses. At 9 V the duty cycle is higher, so the LM2596's internal switch
+conducts for more of each cycle, and efficiency falls to 74.2% at 1.5 A. At 12 V and
+15 V it holds at about 77%.
+
+Across every load and input voltage the output stayed between 4.90 V and 4.92 V.
 
 ## What I learned
 
