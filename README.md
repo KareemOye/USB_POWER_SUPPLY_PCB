@@ -87,11 +87,11 @@ Before measuring ripple, I checked the noise floor by clipping the probe tip to 
 
 The switching frequency was about 156 kHz at every load, within the LM2596's 150 kHz nominal range. At 0.1 A and below the converter runs in discontinuous conduction mode (DCM): the inductor current reaches zero each cycle, which shows up as ringing at the bottom of the waveform. From 0.25 A upwards it is in continuous conduction mode (CCM), and the ripple is a clean triangle that stays almost constant at about 125 mV up to full load. The Vpp values include the short spikes at the switching edges seen in the noise floor check; the triangle itself is closer to 100 mV.
 
-![Output ripple at 0.1 A](images/0.1A_ripple.PNG)
+![Output ripple at 0.1 A](v01/0.1A_ripple.PNG)
 
-![Output ripple at 1.5 A](images/1.5A_ripple.PNG)
+![Output ripple at 1.5 A](v01/1.5A_ripple.PNG)
 
-Other captures: [0 A](images/0.0A_ripple.PNG), [0.25 A](images/0.25A_ripple.PNG), [0.5 A](images/0.5A_ripple.PNG), [1.0 A](images/1.0A_ripple.PNG)
+Other captures: [0 A](v01/0.0A_ripple.PNG), [0.25 A](v01/0.25A_ripple.PNG), [0.5 A](v01/0.5A_ripple.PNG), [1.0 A](v01/1.0A_ripple.PNG)
 
 *Note: the statistics panel on the captures was not reset between measurements, so its values are not valid. Figures in the text are read from the live Vpp measurement.*
 
