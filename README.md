@@ -66,11 +66,11 @@ Across every load and input voltage the output stayed between 4.90 V and 4.92 V.
 
 ### Output ripple
 
-I measured output ripple with an R&S RTB2004 oscilloscope, using AC coupling, the 20 MHz bandwidth limit and a 10:1 probe with the ground spring, probed directly at the output. The input voltage was 12V for all ripple measurements.
+I measured output ripple with an R&S RTB2004 oscilloscope, using AC coupling, the 20 MHz bandwidth limit and a 10:1 probe with the ground spring, probed directly at the output. The input voltage was 12 V for all ripple measurements.
 
 #### Noise floor
 
-Before measuring ripple, I checked the noise floor by clipping the probe tip to its own ground spring at the output while the converter was running, with the same scope settings. The baseline is only a few millivolts. The measured peak to peak of about 38 mV (mean over 263 waveforms) comes almost entirely from short spikes at the switching edges. These spikes are pickup from the switch node, not real output ripple.
+Before measuring ripple, I checked the noise floor by clipping the probe tip to its own ground spring at the output while the converter was running, with the same scope settings. The baseline is only a few millivolts. The measured peak to peak of about 38 mV comes almost entirely from short spikes at the switching edges. These spikes are pickup from the switch node, not real output ripple.
 
 ![Noise floor check](v01/Floorcheck.PNG)
 
@@ -78,7 +78,7 @@ Before measuring ripple, I checked the noise floor by clipping the probe tip to 
 
 | Load (A) | Ripple Vpp (mV) | Mode |
 |---|---|---|
-| 0 | 27 | DCM |
+| 0 | 27 | Light Load |
 | 0.1 | 75 | DCM |
 | 0.25 | 122 | CCM |
 | 0.5 | 123 | CCM |
@@ -109,7 +109,7 @@ At 0.1 A the converter is in DCM. The on time is shorter, about 1.9 µs (duty cy
 
 ### Thermal
 
-I took thermal images with a FLIR camera at 1.5 A load and 12 V input, after the board had been running for 5 to 10 minutes. Room temperature was about 22 °C.
+I took thermal images with a FLIR camera at 1.5 A load and 12 V input, after the board had been running for approximately 10 minutes. Room temperature was about 22 °C.
 
 | Component | Temperature (°C) | Rise above ambient (°C) |
 |---|---|---|
