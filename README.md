@@ -107,6 +107,23 @@ At 0.1 A the converter is in DCM. The on time is shorter, about 1.9 µs (duty cy
 
 ![Switch node at 0.1 A](V01/0.1A_switchnode.PNG)
 
+### Thermal
+
+I took thermal images with a FLIR camera at 1.5 A load and 12 V input, after the board had been running for 5 to 10 minutes. Room temperature was about 22 °C.
+
+| Component | Temperature (°C) | Rise above ambient (°C) |
+|---|---|---|
+| LM2596 regulator IC | ~45 | ~23 |
+| Schottky diode | ~56 | ~34 |
+
+The diode is the hottest part on the board, which is expected, since it carries the full load current for the whole off time of each cycle (about half the period at 1.5 A). Both temperatures are well within safe limits for continuous operation.
+
+The LM2596's metal tab is shiny, and shiny surfaces have low emissivity, so the thermal camera likely reads the IC somewhat lower than its real temperature.
+
+![LM2596 at 1.5 A](V01/thermal_ic.PNG)
+
+![Schottky diode at 1.5 A](V01/thermal_diode.PNG)
+
 ## What I learned
 
 This was my first time taking a circuit all the way from schematic to a
