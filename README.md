@@ -122,7 +122,7 @@ The LM2596's metal tab is shiny, and shiny surfaces have low emissivity, so the 
 
 ![LM2596 at 1.5 A](V01/thermal_ic.jpg)
 
-![Schottky diode at 1.5 A](V01/thermal_diode.jpg)
+![Schottky diode at 1.5 A](v01/thermal_diode.jpg)
 
 ## What I learned
 
