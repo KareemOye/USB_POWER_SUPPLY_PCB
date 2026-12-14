@@ -73,7 +73,27 @@ I measured output ripple with an R&S RTB2004 oscilloscope, using AC coupling, th
 Before measuring ripple, I checked the noise floor by clipping the probe tip to its own ground spring at the output while the converter was running, with the same scope settings. The baseline is only a few millivolts. The measured peak to peak of about 38 mV (mean over 263 waveforms) comes almost entirely from short spikes at the switching edges. These spikes are pickup from the switch node, not real output ripple.
 
 ![Noise floor check](v01/Floorcheck.PNG)
-*Note: the statistics panel on the captures wasn't reset between measurements, so its values aren't valid. Figures in the text are read from the waveforms.*
+
+#### Ripple vs load
+
+| Load (A) | Ripple Vpp (mV) | Mode |
+|---|---|---|
+| 0 | 27 | DCM |
+| 0.1 | 75 | DCM |
+| 0.25 | 122 | CCM |
+| 0.5 | 123 | CCM |
+| 1.0 | 124 | CCM |
+| 1.5 | 127 | CCM |
+
+The switching frequency was about 156 kHz at every load, within the LM2596's 150 kHz nominal range. At 0.1 A and below the converter runs in discontinuous conduction mode (DCM): the inductor current reaches zero each cycle, which shows up as ringing at the bottom of the waveform. From 0.25 A upwards it is in continuous conduction mode (CCM), and the ripple is a clean triangle that stays almost constant at about 125 mV up to full load. The Vpp values include the short spikes at the switching edges seen in the noise floor check; the triangle itself is closer to 100 mV.
+
+![Output ripple at 0.1 A](images/0.1A_ripple.PNG)
+
+![Output ripple at 1.5 A](images/1.5A_ripple.PNG)
+
+Other captures: [0 A](images/0.0A_ripple.PNG), [0.25 A](images/0.25A_ripple.PNG), [0.5 A](images/0.5A_ripple.PNG), [1.0 A](images/1.0A_ripple.PNG)
+
+*Note: the statistics panel on the captures was not reset between measurements, so its values are not valid. Figures in the text are read from the live Vpp measurement.*
 
 ## What I learned
 
