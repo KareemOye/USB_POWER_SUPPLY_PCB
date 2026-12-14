@@ -44,7 +44,7 @@ the output regulation isn't disturbed, and the power traces are widened to
 
 ## Testing & Measurement
 
-Efficiency
+###Efficiency
 
 I measured efficiency at three input voltages (9 V, 12 V and 15 V), with output loads
 from no load up to 1.5 A, which is the current rating of the USB connector. At each
