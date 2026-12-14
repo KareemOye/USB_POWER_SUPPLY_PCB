@@ -120,9 +120,9 @@ The diode is the hottest part on the board, which is expected, since it carries 
 
 The LM2596's metal tab is shiny, and shiny surfaces have low emissivity, so the thermal camera likely reads the IC somewhat lower than its real temperature.
 
-![LM2596 at 1.5 A](V01/thermal_ic.PNG)
+![LM2596 at 1.5 A](V01/thermal_ic.jpg)
 
-![Schottky diode at 1.5 A](V01/thermal_diode.PNG)
+![Schottky diode at 1.5 A](V01/thermal_diode.jpg)
 
 ## What I learned
 
