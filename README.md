@@ -101,11 +101,11 @@ I measured the switch node (the LM2596 OUTPUT pin, where the diode and inductor 
 
 At 1.5 A the waveform is a clean square wave at about 155 kHz. While the internal switch is on, the node sits at about 10.2 V, below the 12 V input mainly because of the voltage drop across the switch. While it is off, the inductor current flows through the Schottky diode and the node sits just below ground, at about -0.8 V. The duty cycle is about 49%.
 
-![Switch node at 1.5 A](V01/1.5A_switchnode.PNG)
+![Switch node at 1.5 A](v01/1.5A_switchnode.PNG)
 
 At 0.1 A the converter is in DCM. The on time is shorter, about 1.9 µs (duty cycle about 29%). After the switch turns off, the diode conducts for about 2.3 µs until the inductor current reaches zero. The diode then stops conducting, and the inductor rings with the parasitic capacitance at the switch node, around the 4.9 V output level, at roughly 1.3 MHz until the next cycle starts. This ringing is normal in DCM, and it is the same wobble visible at the bottom of the 0.1 A ripple waveform.
 
-![Switch node at 0.1 A](V01/0.1A_switchnode.PNG)
+![Switch node at 0.1 A](v01/0.1A_switchnode.PNG)
 
 ### Thermal
 
