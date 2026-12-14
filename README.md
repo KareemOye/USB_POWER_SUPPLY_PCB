@@ -44,7 +44,7 @@ the output regulation isn't disturbed, and the power traces are widened to
 
 ## Testing & Measurement
 
-###Efficiency
+### Efficiency
 
 I measured efficiency at three input voltages (9 V, 12 V and 15 V), with output loads
 from no load up to 1.5 A, which is the current rating of the USB connector. At each
@@ -63,6 +63,16 @@ conducts for more of each cycle, and efficiency falls to 74.2% at 1.5 A. At 12 V
 15 V it holds at about 77%.
 
 Across every load and input voltage the output stayed between 4.90 V and 4.92 V.
+
+### Output ripple
+
+I measured output ripple with an R&S RTB2004 oscilloscope, using AC coupling, the 20 MHz bandwidth limit and a 10:1 probe with the ground spring, probed directly at the output. The input voltage was 12V for all ripple measurements.
+
+#### Noise floor
+
+Before measuring ripple, I checked the noise floor by clipping the probe tip to its own ground spring at the output while the converter was running, with the same scope settings. The baseline is only a few millivolts. The measured peak to peak of about 38 mV (mean over 263 waveforms) comes almost entirely from short spikes at the switching edges. These spikes are pickup from the switch node, not real output ripple.
+
+![Noise floor check](v01/Floorcheck.PNG)
 
 ## What I learned
 
