@@ -73,6 +73,7 @@ I measured output ripple with an R&S RTB2004 oscilloscope, using AC coupling, th
 Before measuring ripple, I checked the noise floor by clipping the probe tip to its own ground spring at the output while the converter was running, with the same scope settings. The baseline is only a few millivolts. The measured peak to peak of about 38 mV (mean over 263 waveforms) comes almost entirely from short spikes at the switching edges. These spikes are pickup from the switch node, not real output ripple.
 
 ![Noise floor check](v01/Floorcheck.PNG)
+*Note: the statistics panel on the captures wasn't reset between measurements, so its values aren't valid. Figures in the text are read from the waveforms.*
 
 ## What I learned
 
