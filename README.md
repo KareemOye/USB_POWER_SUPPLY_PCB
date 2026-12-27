@@ -1,6 +1,6 @@
 # USB Power Supply (12 V to 5 V)
 ![Finished board](v01/Images/USBPOWER_V01_IMAGE1%20copy.png)
-![Finished board](v01/USBPOWER_V01_IMAGE2%20copy.png)
+![Finished board](v01/Images/USBPOWER_V01_IMAGE2%20copy.png)
 
 I started this project shortly before beginning my electrical engineering
 studies, as a way to learn electronics and circuit design through hands-on
@@ -24,7 +24,7 @@ switching. At the output, a 330 µF electrolytic and a 100 nF ceramic reduce
 ripple, the USB D+ and D- lines are shorted so devices recognise it as a
 charger, and a power LED shows when the output is live.
 
-![Schematic](v01/USBPOWER_V01_SCHEMATIC.png)
+![Schematic](v01/Images/USBPOWER_V01_SCHEMATIC.png)
 
 
 
@@ -40,7 +40,7 @@ The feedback trace is routed away from the inductor and switching node so
 the output regulation isn't disturbed, and the power traces are widened to
 1 mm to handle the current. 
 
-![3D render of the board](v01/USBPOWER_V01_3DVIEWER.png)
+![3D render of the board](v01/Images/USBPOWER_V01_3DVIEWER.png)
 
 ## Testing & Measurement
 
@@ -51,7 +51,7 @@ from no load up to 1.5 A, which is the current rating of the USB connector. At e
 point I logged input voltage and current as well as output voltage and current. Efficiency
 is calculated as P_out / P_in.
 
-![Efficiency graph](v01/Efficiency_vs_OutputCurrent.png)
+![Efficiency graph](v01/Images/Efficiency_vs_OutputCurrent.png)
 
 Efficiency peaks at about 80% between 0.5 A and 1 A at every input voltage. The best
 result was 80.7% at 12 V in and 1 A output. At light load, efficiency is limited by fixed
@@ -72,7 +72,7 @@ I measured output ripple with an R&S RTB2004 oscilloscope, using AC coupling, th
 
 Before measuring ripple, I checked the noise floor by clipping the probe tip to its own ground spring at the output while the converter was running, with the same scope settings. The baseline is only a few millivolts. The measured peak to peak of about 38 mV comes almost entirely from short spikes at the switching edges. These spikes are pickup from the switch node, not real output ripple.
 
-![Noise floor check](v01/Floorcheck.PNG)
+![Noise floor check](v01/Images/Floorcheck.PNG)
 
 #### Ripple vs load
 
@@ -87,11 +87,11 @@ Before measuring ripple, I checked the noise floor by clipping the probe tip to 
 
 The switching frequency was about 156 kHz at every load, within the LM2596's 150 kHz nominal range. At 0.1 A and below the converter runs in discontinuous conduction mode (DCM): the inductor current reaches zero each cycle, which shows up as ringing at the bottom of the waveform. From 0.25 A upwards it is in continuous conduction mode (CCM), and the ripple is a clean triangle that stays almost constant at about 125 mV up to full load. The Vpp values include the short spikes at the switching edges seen in the noise floor check; the triangle itself is closer to 100 mV.
 
-![Output ripple at 0.1 A](v01/0.1A_ripple.PNG)
+![Output ripple at 0.1 A](v01/Images/0.1A_ripple.PNG)
 
-![Output ripple at 1.5 A](v01/1.5A_ripple.PNG)
+![Output ripple at 1.5 A](v01/Images/1.5A_ripple.PNG)
 
-Other captures: [0 A](v01/0.0A_ripple.PNG), [0.25 A](v01/0.25A_ripple.PNG), [0.5 A](v01/0.5A_ripple.PNG), [1.0 A](v01/1.0A_ripple.PNG)
+Other captures: [0 A](v01/Images/0.0A_ripple.PNG), [0.25 A](v01/Images/0.25A_ripple.PNG), [0.5 A](v01/Images/0.5A_ripple.PNG), [1.0 A](v01/Images/1.0A_ripple.PNG)
 
 *Note: the statistics panel on the captures was not reset between measurements, so its values are not valid. Figures in the text are read from the live Vpp measurement.*
 
@@ -101,11 +101,11 @@ I measured the switch node (the LM2596 OUTPUT pin, where the diode and inductor 
 
 At 1.5 A the waveform is a clean square wave at about 155 kHz. While the internal switch is on, the node sits at about 10.2 V, below the 12 V input mainly because of the voltage drop across the switch. While it is off, the inductor current flows through the Schottky diode and the node sits just below ground, at about -0.8 V. The duty cycle is about 49%.
 
-![Switch node at 1.5 A](v01/1.5A_switchnode.PNG)
+![Switch node at 1.5 A](v01/Images/1.5A_switchnode.PNG)
 
 At 0.1 A the converter is in DCM. The on time is shorter, about 1.9 µs (duty cycle about 29%). After the switch turns off, the diode conducts for about 2.3 µs until the inductor current reaches zero. The diode then stops conducting, and the inductor rings with the parasitic capacitance at the switch node, around the 4.9 V output level, at roughly 1.3 MHz until the next cycle starts. This ringing is normal in DCM, and it is the same wobble visible at the bottom of the 0.1 A ripple waveform.
 
-![Switch node at 0.1 A](v01/0.1A_switchnode.PNG)
+![Switch node at 0.1 A](v01/Images/0.1A_switchnode.PNG)
 
 ### Thermal
 
@@ -120,9 +120,9 @@ The diode is the hottest part on the board, which is expected, since it carries 
 
 The LM2596's metal tab is shiny, and shiny surfaces have low emissivity, so the thermal camera likely reads the IC somewhat lower than its real temperature.
 
-![LM2596 at 1.5 A](v01/thermal_ic.jpg)
+![LM2596 at 1.5 A](v01/Images/thermal_ic.jpg)
 
-![Schottky diode at 1.5 A](v01/thermal_diode.jpg)
+![Schottky diode at 1.5 A](v01/Images/thermal_diode.jpg)
 
 ## What I learned
 
