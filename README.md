@@ -1,5 +1,5 @@
 # USB Power Supply (12 V to 5 V)
-![Finished board](v01/images/USBPOWER_V01_IMAGE1%20copy.png)
+![Finished board](v01/Images/USBPOWER_V01_IMAGE1%20copy.png)
 ![Finished board](v01/USBPOWER_V01_IMAGE2%20copy.png)
 
 I started this project shortly before beginning my electrical engineering
