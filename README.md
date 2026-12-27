@@ -117,7 +117,7 @@ I took thermal images with a FLIR camera at 1.5 A load and 12 V input, after the
 
 The diode is the hottest part on the board, which is expected, since it carries the full load current for the whole off time of each cycle (about half the period at 1.5 A). Both temperatures are well within safe limits for continuous operation.
 
-The LM2596's metal tab is shiny, and shiny surfaces have low emissivity, so the thermal camera likely reads the IC somewhat lower than its real temperature.
+The LM2596's metal tab has low emissivity, so its actual temperature is higher than the camera shows.
 
 ![LM2596 at 1.5 A](v01/Images/thermal_ic.jpg)
 
@@ -125,16 +125,9 @@ The LM2596's metal tab is shiny, and shiny surfaces have low emissivity, so the 
 
 ## What I learned
 
-This was my first time taking a circuit all the way from schematic to a
-working board. I learned how a buck converter works in practice, how to read
-a datasheet to choose supporting components, and how much layout matters
-for switching circuits. The build also taught me the practical side:
-footprints, ordering parts and hand soldering.
+This was my first time taking a circuit all the way from schematic to a working, tested board. I learned how to choose supporting components from a datasheet, how much layout matters in a switching circuit, and the practical side of footprints, ordering parts and hand soldering. Testing taught me how to measure output ripple, switch node waveforms, efficiency and temperature, and what those results say about the design.
 
-Looking back, the layout is quite spread out and wasn't optimized for size or 
-performance. The next revision applies what I learned here, with SMD components, a
-tighter layout and a 4-layer stackup, bringing the board down from 145 × 38 mm
-to 41 × 37 mm.
+Looking back, the layout is spread out and wasn't optimized for size or performance. The next revision uses SMD components, a tighter layout and a 4-layer stackup, bringing the board down from 145 × 38 mm to 41 × 37 mm, about 72% less area.
 
 ## Next revision (in progress)
 
