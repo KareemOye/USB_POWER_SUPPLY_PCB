@@ -5,8 +5,7 @@
 I started this project shortly before beginning my electrical engineering
 studies, as a way to learn electronics and circuit design through hands-on
 experience. A 12 V to 5 V USB step-down supply seemed like a good first PCB
-build, and having now designed and assembled it, I think that was the right
-call.
+build, and having now designed and assembled it, I think that was the accurate assessment.
 
 
  ## Design
